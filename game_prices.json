@@ -6709,5 +6709,15 @@
         "is_strategic_hype": false,
         "start_date": "17-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "PlateUp!": {
+        "price": null,
+        "publisher": "Yogscast Games",
+        "original_release_date": "2022-08-04",
+        "aggregated_rating": "Score Not Found",
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "18-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
