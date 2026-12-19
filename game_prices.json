@@ -6719,5 +6719,15 @@
         "is_strategic_hype": false,
         "start_date": "18-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "1000xRESIST": {
+        "price": null,
+        "publisher": "Fellow Traveller",
+        "original_release_date": "2024-05-09",
+        "aggregated_rating": "Score Not Found",
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "19-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
