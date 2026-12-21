@@ -6739,5 +6739,15 @@
         "is_strategic_hype": false,
         "start_date": "20-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "Demonic Mahjong": {
+        "price": null,
+        "publisher": "Omegames Studio",
+        "original_release_date": "2025-07-16",
+        "aggregated_rating": "Score Not Found",
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "21-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
