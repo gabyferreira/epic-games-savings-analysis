@@ -6749,5 +6749,15 @@
         "is_strategic_hype": false,
         "start_date": "21-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "Dungeon Clawler": {
+        "price": null,
+        "publisher": "Stray Fawn Studio",
+        "original_release_date": "2026-04-30",
+        "aggregated_rating": "Score Not Found",
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "22-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }

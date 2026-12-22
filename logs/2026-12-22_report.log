@@ -1,0 +1,276 @@
+2026-12-22 16:34:54,233 - INFO - Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+2026-12-22 16:34:54,561 - INFO - generated new fontManager
+2026-12-22 16:34:54,934 - INFO - ✅ Migration Successful!
+2026-12-22 16:34:55,190 - INFO - Added 1 new games!
+2026-12-22 16:34:55,441 - INFO - 🔍 Found 653 games needing metadata. Starting IGDB + Steam + CheapShark enrichment...
+2026-12-22 16:34:55,537 - INFO - 📅 Fetching Basic Metadata: LEGO Batman Trilogy
+2026-12-22 16:34:55,733 - INFO - 🎯 IGDB Match: 'LEGO Batman Trilogy' (100%)
+2026-12-22 16:34:55,765 - INFO - 📅 Fetching Basic Metadata: Antstream
+2026-12-22 16:34:55,862 - INFO - 📅 Fetching Basic Metadata: The Drone Racing League Simulator
+2026-12-22 16:34:55,917 - INFO - 🎯 IGDB Match: 'The Drone Racing League Simulator' (100%)
+2026-12-22 16:34:55,925 - INFO - 📅 Fetching Basic Metadata: Dark Deity
+2026-12-22 16:34:55,994 - INFO - 🎯 IGDB Match: 'Dark Deity' (100%)
+2026-12-22 16:34:56,005 - INFO - 📅 Fetching Basic Metadata: RPG in a Box
+2026-12-22 16:34:56,072 - INFO - 🎯 IGDB Match: 'RPG in a Box' (100%)
+2026-12-22 16:34:56,080 - INFO - 📅 Fetching Basic Metadata: Fallout Classic Collection
+2026-12-22 16:34:56,131 - INFO - 🎯 IGDB Match: 'Fallout Classic Collection' (100%)
+2026-12-22 16:34:56,141 - INFO - 📅 Fetching Basic Metadata: Recipe for Disaster
+2026-12-22 16:34:56,194 - INFO - 🎯 IGDB Match: 'Recipe For Disaster' (100%)
+2026-12-22 16:34:56,201 - INFO - 📅 Fetching Basic Metadata: World of Warships — Starter Pack: Ishizuchi
+2026-12-22 16:34:56,307 - INFO - 🎯 IGDB Match: 'World of Warships: Starter Pack - Ishizuchi' (98%)
+2026-12-22 16:34:56,315 - INFO - 📅 Fetching Basic Metadata: Poker Club
+2026-12-22 16:34:56,369 - INFO - 🎯 IGDB Match: 'Poker Club' (100%)
+2026-12-22 16:34:56,377 - INFO - 📅 Fetching Basic Metadata: The Sims 4 The Daring Lifestyle Bundle
+2026-12-22 16:34:56,440 - INFO - 🎯 IGDB Match: 'The Sims 4: The Daring Lifestyle Bundle' (99%)
+2026-12-22 16:34:56,450 - INFO - 📅 Fetching Basic Metadata: Dodo Peak
+2026-12-22 16:34:56,509 - INFO - 🎯 IGDB Match: 'Dodo Peak' (100%)
+2026-12-22 16:34:56,517 - INFO - 📅 Fetching Basic Metadata: Spelldrifter
+2026-12-22 16:34:56,610 - INFO - 🎯 IGDB Match: 'Spelldrifter' (100%)
+2026-12-22 16:34:56,618 - INFO - 📅 Fetching Basic Metadata: Model Builder
+2026-12-22 16:34:56,672 - INFO - 🎯 IGDB Match: 'Model Builder' (100%)
+2026-12-22 16:34:56,679 - INFO - 📅 Fetching Basic Metadata: Godlike Burger
+2026-12-22 16:34:56,748 - INFO - 🎯 IGDB Match: 'Godlike Burger' (100%)
+2026-12-22 16:34:56,755 - INFO - 📅 Fetching Basic Metadata: Q.U.B.E. Ultimate Bundle
+2026-12-22 16:34:56,805 - INFO - 🎯 IGDB Match: 'Q.U.B.E. Ultimate Bundle' (100%)
+2026-12-22 16:34:56,814 - INFO - 📅 Fetching Basic Metadata: Jitsu Squad
+2026-12-22 16:34:56,866 - INFO - 🎯 IGDB Match: 'Jitsu Squad' (100%)
+2026-12-22 16:34:56,872 - INFO - 📅 Fetching Basic Metadata: Mighty Fight Federation
+2026-12-22 16:34:56,930 - INFO - 🎯 IGDB Match: 'Mighty Fight Federation' (100%)
+2026-12-22 16:34:56,940 - INFO - 📅 Fetching Basic Metadata: LOVE
+2026-12-22 16:34:57,036 - INFO - 🎯 IGDB Match: 'Love Love Love' (90%)
+2026-12-22 16:34:57,045 - INFO - 📅 Fetching Basic Metadata: Call of The Wild: The Angler
+2026-12-22 16:34:57,087 - WARNING - IGDB Error for Call of The Wild: The Angler: string indices must be integers, not 'str'
+2026-12-22 16:34:57,098 - INFO - 📅 Fetching Basic Metadata: Rawmen: Food Fighter Arena
+2026-12-22 16:34:57,145 - WARNING - IGDB Error for Rawmen: Food Fighter Arena: string indices must be integers, not 'str'
+2026-12-22 16:34:57,152 - INFO - 📅 Fetching Basic Metadata: World of Warships – Starter Pack: Albany
+2026-12-22 16:34:57,249 - INFO - 📅 Fetching Basic Metadata: Fallout Classic Edition
+2026-12-22 16:34:57,305 - WARNING - IGDB Error for Fallout Classic Edition: string indices must be integers, not 'str'
+2026-12-22 16:34:57,313 - INFO - 📅 Fetching Basic Metadata: Outliver: Tribulation
+2026-12-22 16:34:57,354 - WARNING - IGDB Error for Outliver: Tribulation: string indices must be integers, not 'str'
+2026-12-22 16:34:57,363 - INFO - 📅 Fetching Basic Metadata: Bus Simulator 21 Next Stop
+2026-12-22 16:34:57,403 - WARNING - IGDB Error for Bus Simulator 21 Next Stop: string indices must be integers, not 'str'
+2026-12-22 16:34:57,412 - INFO - 📅 Fetching Basic Metadata: Turmoil
+2026-12-22 16:34:57,515 - INFO - 🎯 IGDB Match: 'Turmoil' (100%)
+2026-12-22 16:34:57,523 - INFO - 📅 Fetching Basic Metadata: World War Z Aftermath
+2026-12-22 16:34:57,565 - WARNING - IGDB Error for World War Z Aftermath: string indices must be integers, not 'str'
+2026-12-22 16:34:57,572 - INFO - 📅 Fetching Basic Metadata: World Of Warships – Anniversary Party Flavor
+2026-12-22 16:34:57,613 - WARNING - IGDB Error for World Of Warships – Anniversary Party Flavor: string indices must be integers, not 'str'
+2026-12-22 16:34:57,621 - INFO - 📅 Fetching Basic Metadata: Neko Ghost, Jump!
+2026-12-22 16:34:57,667 - WARNING - IGDB Error for Neko Ghost, Jump!: string indices must be integers, not 'str'
+2026-12-22 16:34:57,675 - INFO - 📅 Fetching Basic Metadata: Super Space Club
+2026-12-22 16:34:57,727 - INFO - 🎯 IGDB Match: 'Super Space Club' (100%)
+2026-12-22 16:34:57,734 - INFO - 📅 Fetching Basic Metadata: Touch Type Tale
+2026-12-22 16:34:57,776 - WARNING - IGDB Error for Touch Type Tale: string indices must be integers, not 'str'
+2026-12-22 16:34:57,783 - INFO - 📅 Fetching Basic Metadata: Gigapocalypse
+2026-12-22 16:34:57,823 - WARNING - IGDB Error for Gigapocalypse: string indices must be integers, not 'str'
+2026-12-22 16:34:57,831 - INFO - 📅 Fetching Basic Metadata: Legion TD2
+2026-12-22 16:34:57,872 - WARNING - IGDB Error for Legion TD2: string indices must be integers, not 'str'
+2026-12-22 16:34:57,881 - INFO - 📅 Fetching Basic Metadata: Nightingale
+2026-12-22 16:34:57,925 - WARNING - IGDB Error for Nightingale: string indices must be integers, not 'str'
+2026-12-22 16:34:57,934 - INFO - 📅 Fetching Basic Metadata: Godzilla Voxel Wars
+2026-12-22 16:34:57,980 - WARNING - IGDB Error for Godzilla Voxel Wars: string indices must be integers, not 'str'
+2026-12-22 16:34:57,990 - INFO - 📅 Fetching Basic Metadata: Trine Classic Collection
+2026-12-22 16:34:58,043 - INFO - 🎯 IGDB Match: 'Trine Classic Collection' (100%)
+2026-12-22 16:34:58,051 - INFO - 📅 Fetching Basic Metadata: Poison Retro Set
+2026-12-22 16:34:58,091 - WARNING - IGDB Error for Poison Retro Set: string indices must be integers, not 'str'
+2026-12-22 16:34:58,098 - INFO - 📅 Fetching Basic Metadata: The Darkside Detective A Fumble in the Dark
+2026-12-22 16:34:58,174 - WARNING - IGDB Error for The Darkside Detective A Fumble in the Dark: string indices must be integers, not 'str'
+2026-12-22 16:34:58,181 - INFO - 📅 Fetching Basic Metadata: Return to Ash
+2026-12-22 16:34:58,232 - INFO - 🎯 IGDB Match: 'Return to Ash' (100%)
+2026-12-22 16:34:58,239 - INFO - 🏢 Publisher Search: STALCRAFT: X Starter Edition
+2026-12-22 16:34:59,554 - INFO - 📅 Fetching Basic Metadata: STALCRAFT: X Starter Edition
+2026-12-22 16:34:59,613 - INFO - 📅 Fetching Basic Metadata: Boxes: Lost Fragments
+2026-12-22 16:34:59,664 - INFO - 🎯 IGDB Match: 'Boxes: Lost Fragments' (100%)
+2026-12-22 16:34:59,670 - INFO - 📅 Fetching Basic Metadata: My Night Job
+2026-12-22 16:34:59,724 - INFO - 🎯 IGDB Match: 'My Night Job' (100%)
+2026-12-22 16:34:59,732 - INFO - 📅 Fetching Basic Metadata: Electrician Simulator
+2026-12-22 16:34:59,789 - INFO - 🎯 IGDB Match: 'Electrician Simulator' (100%)
+2026-12-22 16:34:59,796 - INFO - 🏢 Publisher Search: World of Warships — Epic Anniversary Tachibana Pack
+2026-12-22 16:35:01,152 - INFO - 📅 Fetching Basic Metadata: World of Warships — Epic Anniversary Tachibana Pack
+2026-12-22 16:35:01,214 - INFO - 📅 Fetching Basic Metadata: Hyper Echelon
+2026-12-22 16:35:01,270 - INFO - 🎯 IGDB Match: 'Hyper Echelon' (100%)
+2026-12-22 16:35:01,277 - INFO - 📅 Fetching Basic Metadata: Havendock
+2026-12-22 16:35:01,332 - INFO - 🎯 IGDB Match: 'Havendock' (100%)
+2026-12-22 16:35:01,339 - INFO - 📅 Fetching Basic Metadata: Clone Drone in the Danger Zone
+2026-12-22 16:35:01,392 - INFO - 🎯 IGDB Match: 'Clone Drone in the Danger Zone' (100%)
+2026-12-22 16:35:01,399 - INFO - 🏢 Publisher Search: TOMAK: Save the Earth Regeneration
+2026-12-22 16:35:02,712 - INFO - 📅 Fetching Basic Metadata: TOMAK: Save the Earth Regeneration
+2026-12-22 16:35:02,785 - INFO - 🎯 IGDB Match: 'Tomak: Save the Earth Regeneration' (100%)
+2026-12-22 16:35:02,792 - INFO - 📅 Fetching Basic Metadata: Prop Sumo
+2026-12-22 16:35:02,880 - INFO - 🎯 IGDB Match: 'Prop Sumo' (100%)
+2026-12-22 16:35:02,887 - INFO - 📅 Fetching Basic Metadata: The Stone of Madness
+2026-12-22 16:35:02,940 - INFO - 🎯 IGDB Match: 'The Stone of Madness' (100%)
+2026-12-22 16:35:02,947 - INFO - 📅 Fetching Basic Metadata: Firestone Online Idle RPG
+2026-12-22 16:35:02,999 - INFO - 🎯 IGDB Match: 'Firestone: Idle Clicker Online RPG' (95%)
+2026-12-22 16:35:03,006 - INFO - 📅 Fetching Basic Metadata: Oddsparks: An Automation Adventure
+2026-12-22 16:35:03,060 - INFO - 🎯 IGDB Match: 'Oddsparks: An Automation Adventure' (100%)
+2026-12-22 16:35:03,067 - INFO - 📅 Fetching Basic Metadata: Trash Goblin
+2026-12-22 16:35:03,151 - INFO - 🎯 IGDB Match: 'Trash Goblin' (100%)
+2026-12-22 16:35:03,158 - INFO - 🏢 Publisher Search: The Telltale Batman Shadows Edition
+2026-12-22 16:35:04,431 - INFO - 📅 Fetching Basic Metadata: The Telltale Batman Shadows Edition
+2026-12-22 16:35:04,482 - INFO - 🎯 IGDB Match: 'Telltale Batman Shadows Edition' (95%)
+2026-12-22 16:35:04,489 - INFO - 🏢 Publisher Search: Sunderfolk - Standard Edition
+2026-12-22 16:35:05,814 - INFO - 📅 Fetching Basic Metadata: Sunderfolk - Standard Edition
+2026-12-22 16:35:05,947 - INFO - 📅 Fetching Basic Metadata: Down in Bermuda
+2026-12-22 16:35:05,996 - INFO - 🎯 IGDB Match: 'Down in Bermuda' (100%)
+2026-12-22 16:35:06,003 - INFO - 📅 Fetching Basic Metadata: Tomb Raider I-III Remastered Starring Lara Croft
+2026-12-22 16:35:06,062 - INFO - 📅 Fetching Basic Metadata: LONESTAR
+2026-12-22 16:35:06,114 - INFO - 🎯 IGDB Match: 'LoneStar' (100%)
+2026-12-22 16:35:06,120 - INFO - 📅 Fetching Basic Metadata: Calico
+2026-12-22 16:35:06,188 - INFO - 🎯 IGDB Match: 'Calico' (100%)
+2026-12-22 16:35:06,195 - INFO - 📅 Fetching Basic Metadata: Rogue Waters
+2026-12-22 16:35:06,246 - INFO - 🎯 IGDB Match: 'Rogue Waters' (100%)
+2026-12-22 16:35:06,254 - INFO - 📅 Fetching Basic Metadata: The Ouroboros King
+2026-12-22 16:35:06,304 - INFO - 🎯 IGDB Match: 'The Ouroboros King' (100%)
+2026-12-22 16:35:06,312 - INFO - 🏢 Publisher Search: Warhammer 40K Speed Freeks
+2026-12-22 16:35:07,687 - INFO - 📅 Fetching Basic Metadata: I Have No Mouth, and I Must Scream
+2026-12-22 16:35:07,740 - INFO - 🎯 IGDB Match: 'I Have No Mouth, and I Must Scream' (100%)
+2026-12-22 16:35:07,747 - INFO - 📅 Fetching Basic Metadata: Nova Lands
+2026-12-22 16:35:07,801 - INFO - 🎯 IGDB Match: 'Nova Lands' (100%)
+2026-12-22 16:35:07,808 - INFO - 📅 Fetching Basic Metadata: Tattoo Tycoon
+2026-12-22 16:35:07,900 - INFO - 🎯 IGDB Match: 'Tattoo Tycoon' (100%)
+2026-12-22 16:35:07,907 - INFO - 📅 Fetching Basic Metadata: Echo Generation: Midnight Edition
+2026-12-22 16:35:07,960 - INFO - 🎯 IGDB Match: 'Echo Generation: Midnight Edition' (100%)
+2026-12-22 16:35:07,967 - INFO - 💰 Price Search: Foretales
+2026-12-22 16:35:09,063 - WARNING - Price error for Foretales: string indices must be integers, not 'str'
+2026-12-22 16:35:09,063 - INFO - 📅 Fetching Basic Metadata: Foretales
+2026-12-22 16:35:09,112 - INFO - 🎯 IGDB Match: 'Foretales' (100%)
+2026-12-22 16:35:09,119 - INFO - 💰 Price Search: OTXO
+2026-12-22 16:35:10,161 - WARNING - Price error for OTXO: string indices must be integers, not 'str'
+2026-12-22 16:35:10,162 - INFO - 💰 Price Search: Sol Cesto
+2026-12-22 16:35:11,195 - WARNING - Price error for Sol Cesto: string indices must be integers, not 'str'
+2026-12-22 16:35:11,195 - INFO - 📅 Fetching Basic Metadata: Sol Cesto
+2026-12-22 16:35:11,244 - INFO - 🎯 IGDB Match: 'Sol Cesto' (100%)
+2026-12-22 16:35:11,250 - INFO - 💰 Price Search: Beacon Pines
+2026-12-22 16:35:12,278 - WARNING - Price error for Beacon Pines: string indices must be integers, not 'str'
+2026-12-22 16:35:12,279 - INFO - 💰 Price Search: Caravan SandWitch
+2026-12-22 16:35:13,338 - WARNING - Price error for Caravan SandWitch: string indices must be integers, not 'str'
+2026-12-22 16:35:13,339 - INFO - 💰 Price Search: Cardpocalypse Standard Edition
+2026-12-22 16:35:14,370 - WARNING - Price error for Cardpocalypse Standard Edition: string indices must be integers, not 'str'
+2026-12-22 16:35:14,370 - INFO - 🏢 Publisher Search: Cardpocalypse Standard Edition
+2026-12-22 16:35:15,713 - INFO - 📅 Fetching Basic Metadata: Cardpocalypse Standard Edition
+2026-12-22 16:35:15,853 - INFO - 💰 Price Search: Epic Mage Bundle
+2026-12-22 16:35:16,906 - WARNING - Price error for Epic Mage Bundle: string indices must be integers, not 'str'
+2026-12-22 16:35:16,906 - INFO - 🏢 Publisher Search: Epic Mage Bundle
+2026-12-22 16:35:18,248 - INFO - 📅 Fetching Basic Metadata: Epic Mage Bundle
+2026-12-22 16:35:18,304 - INFO - 💰 Price Search: Rival Stars Horse Racing : Desktop Edition
+2026-12-22 16:35:19,351 - WARNING - Price error for Rival Stars Horse Racing : Desktop Edition: string indices must be integers, not 'str'
+2026-12-22 16:35:19,351 - INFO - 🏢 Publisher Search: Rival Stars Horse Racing : Desktop Edition
+2026-12-22 16:35:20,742 - INFO - 📅 Fetching Basic Metadata: Rival Stars Horse Racing : Desktop Edition
+2026-12-22 16:35:20,833 - INFO - 🎯 IGDB Match: 'Rival Stars Horse Racing: Desktop Edition' (99%)
+2026-12-22 16:35:20,840 - INFO - 💰 Price Search: Alone With You
+2026-12-22 16:35:21,886 - WARNING - Price error for Alone With You: string indices must be integers, not 'str'
+2026-12-22 16:35:21,887 - INFO - 💰 Price Search: Luftrausers
+2026-12-22 16:35:22,914 - WARNING - Price error for Luftrausers: string indices must be integers, not 'str'
+2026-12-22 16:35:22,915 - INFO - 💰 Price Search: Astral Ascent
+2026-12-22 16:35:23,943 - WARNING - Price error for Astral Ascent: string indices must be integers, not 'str'
+2026-12-22 16:35:23,944 - INFO - 💰 Price Search: Mindcop
+2026-12-22 16:35:24,995 - WARNING - Price error for Mindcop: string indices must be integers, not 'str'
+2026-12-22 16:35:24,996 - INFO - 💰 Price Search: Shogun Showdown
+2026-12-22 16:35:26,053 - WARNING - Price error for Shogun Showdown: string indices must be integers, not 'str'
+2026-12-22 16:35:26,054 - INFO - 💰 Price Search: Astrea Six Sided Oracles
+2026-12-22 16:35:27,113 - WARNING - Price error for Astrea Six Sided Oracles: string indices must be integers, not 'str'
+2026-12-22 16:35:27,114 - INFO - 💰 Price Search: Mechabellum
+2026-12-22 16:35:28,152 - WARNING - Price error for Mechabellum: string indices must be integers, not 'str'
+2026-12-22 16:35:28,152 - INFO - 📅 Fetching Basic Metadata: Mechabellum
+2026-12-22 16:35:28,203 - INFO - 🎯 IGDB Match: 'Mechabellum' (100%)
+2026-12-22 16:35:28,210 - INFO - 💰 Price Search: System Shock 2: 25th Anniversary Remaster
+2026-12-22 16:35:29,247 - WARNING - Price error for System Shock 2: 25th Anniversary Remaster: string indices must be integers, not 'str'
+2026-12-22 16:35:29,248 - INFO - 💰 Price Search: BURIED STARS
+2026-12-22 16:35:30,271 - WARNING - Price error for BURIED STARS: string indices must be integers, not 'str'
+2026-12-22 16:35:30,272 - INFO - 💰 Price Search: Out of Sight
+2026-12-22 16:35:31,302 - WARNING - Price error for Out of Sight: string indices must be integers, not 'str'
+2026-12-22 16:35:31,302 - INFO - 📅 Fetching Basic Metadata: Out of Sight
+2026-12-22 16:35:31,473 - INFO - 🎯 IGDB Match: 'Out of Sight' (100%)
+2026-12-22 16:35:31,480 - INFO - 💰 Price Search: TerraScape
+2026-12-22 16:35:32,500 - WARNING - Price error for TerraScape: string indices must be integers, not 'str'
+2026-12-22 16:35:32,500 - INFO - 📅 Fetching Basic Metadata: TerraScape
+2026-12-22 16:35:32,635 - INFO - 🎯 IGDB Match: 'Terrascape' (100%)
+2026-12-22 16:35:32,642 - INFO - 💰 Price Search: Bad Cheese
+2026-12-22 16:35:33,700 - WARNING - Price error for Bad Cheese: string indices must be integers, not 'str'
+2026-12-22 16:35:33,700 - INFO - 📅 Fetching Basic Metadata: Bad Cheese
+2026-12-22 16:35:33,749 - INFO - 🎯 IGDB Match: 'Bad Cheese' (100%)
+2026-12-22 16:35:33,756 - INFO - 💰 Price Search: Agent A: A puzzle in disguise
+2026-12-22 16:35:34,818 - WARNING - Price error for Agent A: A puzzle in disguise: string indices must be integers, not 'str'
+2026-12-22 16:35:34,818 - INFO - 💰 Price Search: Sker Ritual
+2026-12-22 16:35:35,842 - WARNING - Price error for Sker Ritual: string indices must be integers, not 'str'
+2026-12-22 16:35:35,843 - INFO - 💰 Price Search: Home - A Unique Horror Adventure
+2026-12-22 16:35:36,873 - WARNING - Price error for Home - A Unique Horror Adventure: string indices must be integers, not 'str'
+2026-12-22 16:35:36,873 - INFO - 🏢 Publisher Search: Home - A Unique Horror Adventure
+2026-12-22 16:35:38,231 - INFO - 📅 Fetching Basic Metadata: Home - A Unique Horror Adventure
+2026-12-22 16:35:38,350 - INFO - 💰 Price Search: Flotsam
+2026-12-22 16:35:39,381 - WARNING - Price error for Flotsam: string indices must be integers, not 'str'
+2026-12-22 16:35:39,381 - INFO - 📅 Fetching Basic Metadata: Flotsam
+2026-12-22 16:35:39,470 - INFO - 🎯 IGDB Match: 'Flotsam' (100%)
+2026-12-22 16:35:39,477 - INFO - 💰 Price Search: Knightica
+2026-12-22 16:35:40,504 - WARNING - Price error for Knightica: string indices must be integers, not 'str'
+2026-12-22 16:35:40,505 - INFO - 📅 Fetching Basic Metadata: Knightica
+2026-12-22 16:35:40,553 - INFO - 🎯 IGDB Match: 'Knightica' (100%)
+2026-12-22 16:35:40,560 - INFO - 💰 Price Search: Mark of the Deep
+2026-12-22 16:35:41,596 - WARNING - Price error for Mark of the Deep: string indices must be integers, not 'str'
+2026-12-22 16:35:41,597 - INFO - 💰 Price Search: Firestone – Idle Clicker Online RPG
+2026-12-22 16:35:42,627 - WARNING - Price error for Firestone – Idle Clicker Online RPG: string indices must be integers, not 'str'
+2026-12-22 16:35:42,627 - INFO - 🏢 Publisher Search: Firestone – Idle Clicker Online RPG
+2026-12-22 16:35:43,946 - INFO - 📅 Fetching Basic Metadata: Firestone – Idle Clicker Online RPG
+2026-12-22 16:35:44,040 - INFO - 🎯 IGDB Match: 'Firestone: Idle Clicker Online RPG' (99%)
+2026-12-22 16:35:44,047 - INFO - 💰 Price Search: Bread and Fred
+2026-12-22 16:35:45,087 - WARNING - Price error for Bread and Fred: string indices must be integers, not 'str'
+2026-12-22 16:35:45,087 - INFO - 📅 Fetching Basic Metadata: Bread and Fred
+2026-12-22 16:35:45,207 - INFO - 🎯 IGDB Match: 'Bread & Fred' (95%)
+2026-12-22 16:35:45,214 - INFO - 💰 Price Search: Strange Antiquities
+2026-12-22 16:35:46,252 - WARNING - Price error for Strange Antiquities: string indices must be integers, not 'str'
+2026-12-22 16:35:46,253 - INFO - 💰 Price Search: Skull and Bones Deluxe Edition
+2026-12-22 16:35:47,290 - WARNING - Price error for Skull and Bones Deluxe Edition: string indices must be integers, not 'str'
+2026-12-22 16:35:47,291 - INFO - 🏢 Publisher Search: Skull and Bones Deluxe Edition
+2026-12-22 16:35:48,886 - INFO - 📅 Fetching Basic Metadata: Skull and Bones Deluxe Edition
+2026-12-22 16:35:48,942 - INFO - 🎯 IGDB Match: 'Skull and Bones: Deluxe Edition' (98%)
+2026-12-22 16:35:48,949 - INFO - 💰 Price Search: My Time at Sandrock
+2026-12-22 16:35:49,992 - WARNING - Price error for My Time at Sandrock: string indices must be integers, not 'str'
+2026-12-22 16:35:49,993 - INFO - 💰 Price Search: PlateUp!
+2026-12-22 16:35:51,049 - WARNING - Price error for PlateUp!: string indices must be integers, not 'str'
+2026-12-22 16:35:51,049 - INFO - 📅 Fetching Basic Metadata: PlateUp!
+2026-12-22 16:35:51,115 - INFO - 🎯 IGDB Match: 'PlateUp!' (100%)
+2026-12-22 16:35:51,122 - INFO - 💰 Price Search: 1000xRESIST
+2026-12-22 16:35:52,176 - WARNING - Price error for 1000xRESIST: string indices must be integers, not 'str'
+2026-12-22 16:35:52,176 - INFO - 📅 Fetching Basic Metadata: 1000xRESIST
+2026-12-22 16:35:52,245 - INFO - 🎯 IGDB Match: '1000xResist' (100%)
+2026-12-22 16:35:52,252 - INFO - 💰 Price Search: Graveyard Keeper
+2026-12-22 16:35:53,285 - WARNING - Price error for Graveyard Keeper: string indices must be integers, not 'str'
+2026-12-22 16:35:53,285 - INFO - 📅 Fetching Basic Metadata: Graveyard Keeper
+2026-12-22 16:35:53,358 - INFO - 🎯 IGDB Match: 'Graveyard Keeper' (100%)
+2026-12-22 16:35:53,365 - INFO - 💰 Price Search: Demonic Mahjong
+2026-12-22 16:35:54,391 - WARNING - Price error for Demonic Mahjong: string indices must be integers, not 'str'
+2026-12-22 16:35:54,391 - INFO - 📅 Fetching Basic Metadata: Demonic Mahjong
+2026-12-22 16:35:54,444 - INFO - 🎯 IGDB Match: 'Demonic Mahjong' (100%)
+2026-12-22 16:35:54,451 - INFO - 💰 Price Search: Dungeon Clawler
+2026-12-22 16:35:55,488 - WARNING - Price error for Dungeon Clawler: string indices must be integers, not 'str'
+2026-12-22 16:35:55,488 - INFO - 🏢 Publisher Search: Dungeon Clawler
+2026-12-22 16:35:56,911 - INFO - 📅 Fetching Basic Metadata: Dungeon Clawler
+2026-12-22 16:35:57,028 - INFO - 🎯 IGDB Match: 'Dungeon Clawler' (100%)
+2026-12-22 16:35:57,028 - INFO - 🔗 Searching Franchise Context: Dungeon Clawler
+2026-12-22 16:35:57,135 - WARNING - 🌐 Wikidata SPARQL precision lookup failed for Dungeon Clawler: Expecting value: line 1 column 1 (char 0)
+2026-12-22 16:35:57,136 - INFO - 📡 Fallback to IGDB for Dungeon Clawler
+2026-12-22 16:35:57,222 - INFO - 
+--- Starting Data Quality Checks ---
+2026-12-22 16:35:57,233 - INFO - --- Data Quality Checks Complete ---
+
+2026-12-22 16:35:57,255 - INFO - | Metric | Statistics |
+| :--- | :--- |
+| 💰 **Total Market Value** | **$13,332.99** |
+| 📦 **Total Games Collected** | 730 |
+| 🏷️ **Average Retail Price** | $21.23 per game |
+| 💎 **Most Expensive Title** | Civilization 6 Platinum Edition ($79.99) |
+| 👑 **MVP Publisher** | Bethesda Softworks |
+| 🏢 **Value Leaders** | 2K ($579.90), Bethesda Softworks ($544.80), Paradox Interactive ($409.89) |
+| 📈 **Inflation-Adjusted Value** | $15,130.23 |
+| 🎈 **Inflation Bonus** | **+$1,797.24** in purchasing power |
+| 🗓️ **Peak Saving Month** | 🎄 **Seasonality Peak:** December is historically the best month, offering $3,388.17 in savings. |
+| ⭐ **Average Score** | 76.9/100 |
+| 💳 **Subscription Equivalent** | **$161.43 / mo** |
+| 🎯 **Prestige Ratio** | **1.9%** (Strategic Hype) |
+| 🏎️ **Lead Time Avg** | 441 Days to Sequel |
+
+2026-12-22 16:35:57,256 - INFO - ✅ README.md updated.
+2026-12-22 16:35:57,279 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-22 16:35:57,280 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-22 16:36:03,457 - INFO - 📈 All charts generated successfully.
