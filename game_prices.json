@@ -6759,5 +6759,15 @@
         "is_strategic_hype": false,
         "start_date": "22-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "Fortune Seller": {
+        "price": null,
+        "publisher": "Kiwick",
+        "original_release_date": "2026-04-06",
+        "aggregated_rating": "Score Not Found",
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "23-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
