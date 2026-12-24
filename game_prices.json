@@ -6769,5 +6769,15 @@
         "is_strategic_hype": false,
         "start_date": "23-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "Sea of Stars: Sunset Edition": {
+        "price": null,
+        "publisher": "Sabotage Studio",
+        "original_release_date": "2026-06-08",
+        "aggregated_rating": "Score Not Found",
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "24-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
