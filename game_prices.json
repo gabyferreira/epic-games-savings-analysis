@@ -6779,5 +6779,15 @@
         "is_strategic_hype": false,
         "start_date": "24-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "DEATHLOOP": {
+        "price": null,
+        "publisher": "Bethesda Softworks",
+        "original_release_date": "2021-09-14",
+        "aggregated_rating": 89.7,
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "25-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
