@@ -6789,5 +6789,15 @@
         "is_strategic_hype": false,
         "start_date": "25-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "UNBEATABLE": {
+        "price": null,
+        "publisher": "Playstack",
+        "original_release_date": "2025-12-09",
+        "aggregated_rating": 92.0,
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "26-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
