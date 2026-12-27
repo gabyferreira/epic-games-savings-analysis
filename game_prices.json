@@ -6257,7 +6257,7 @@
         "price": 11.99,
         "publisher": "Reshiramoo",
         "original_release_date": "2025-05-02",
-        "aggregated_rating": "Score Not Found",
+        "aggregated_rating": 43.66666666666666,
         "next_sequel_date": "N/A",
         "is_strategic_hype": false,
         "start_date": "28-05-2026",
@@ -6798,6 +6798,16 @@
         "next_sequel_date": "N/A",
         "is_strategic_hype": false,
         "start_date": "26-12-2026",
+        "next_sequel_name": "Standalone"
+    },
+    "Monument Valley 3": {
+        "price": null,
+        "publisher": "ustwo games",
+        "original_release_date": "2025-07-22",
+        "aggregated_rating": "Score Not Found",
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "27-12-2026",
         "next_sequel_name": "Standalone"
     }
 }
