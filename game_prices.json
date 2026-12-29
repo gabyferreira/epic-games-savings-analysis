@@ -1601,7 +1601,7 @@
         "publisher": "SEGA",
         "original_release_date": "2014-10-06",
         "aggregated_rating": 85.63157894736842,
-        "start_date": "22-04-2021",
+        "start_date": "28-12-2026",
         "next_sequel_name": "Standalone",
         "next_sequel_date": "N/A",
         "is_strategic_hype": false
@@ -6808,6 +6808,16 @@
         "next_sequel_date": "N/A",
         "is_strategic_hype": false,
         "start_date": "27-12-2026",
+        "next_sequel_name": "Standalone"
+    },
+    "The Survivalists": {
+        "price": null,
+        "publisher": "Team17",
+        "original_release_date": "2020-10-08",
+        "aggregated_rating": 60.0,
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "29-12-2026",
         "next_sequel_name": "Standalone"
     }
 }
