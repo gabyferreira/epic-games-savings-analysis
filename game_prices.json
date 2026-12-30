@@ -6819,5 +6819,15 @@
         "is_strategic_hype": false,
         "start_date": "29-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "Another Crab's Treasure": {
+        "price": null,
+        "publisher": "Aggro Crab",
+        "original_release_date": "2024-04-25",
+        "aggregated_rating": 76.66666666666667,
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "30-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
