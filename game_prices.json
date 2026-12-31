@@ -6829,5 +6829,15 @@
         "is_strategic_hype": false,
         "start_date": "30-12-2026",
         "next_sequel_name": "Standalone"
+    },
+    "PAYDAY 3": {
+        "price": null,
+        "publisher": "Starbreeze Entertainment",
+        "original_release_date": "2023-09-21",
+        "aggregated_rating": 64.4,
+        "next_sequel_date": "N/A",
+        "is_strategic_hype": false,
+        "start_date": "31-12-2026",
+        "next_sequel_name": "Standalone"
     }
 }
